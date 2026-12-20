@@ -1,0 +1,96 @@
+# Global TMDB CloudStream Plugin
+
+![CloudStream](https://img.shields.io/badge/CloudStream-Extension-3B82F6?style=for-the-badge)
+![Shortcode](https://img.shields.io/badge/Shortcode-tmdbhub-10B981?style=for-the-badge)
+![Quality](https://img.shields.io/badge/Quality-Up%20to%204K-8B5CF6?style=for-the-badge)
+[![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-plugin/stargazers)
+
+Unified **TMDB** extension (**TMDBStream**) for **CloudStream** providing global Movies, TV Series, Asian Dramas, and Anime up to **4K (2160p)** from 7 concurrent sources (**VidRock**, **VidNest**, **VidLink**, **VixSrc**, **KissKH**, **Asiaflix**, and **HiAnime**) with built-in multi-language subtitles.
+
+---
+
+## Support This Project
+
+If you find **TMDBStream** useful, please consider giving this repository a **⭐ Star** on GitHub so more users can discover it!
+
+You can also support ongoing development and maintenance via Crypto (**USDT**):
+
+| Network | Asset | Wallet Address | QR Code |
+|---|---|---|---|
+| **X Layer** | `USDT` | `XKO4F561Df3F9b5AB98d46922e2e47AFe90a664ABd5` | <img src="assets/usdt-xlayer-qr.png" alt="USDT X Layer QR Code" width="140"> |
+| **Ethereum (ERC-20) / Arbitrum** | `USDT` | `0x4f561df3f9b5ab98d46922e2e47afe90a664abd5` | <img src="assets/usdt-erc20-qr.png" alt="USDT Ethereum / Arbitrum QR Code" width="140"> |
+| **Solana** | `USDT` | `6zXi9TSJGii6wpZTpbJUnm7SEHeTq6arS5MJ2LDkxxJP` | <img src="assets/usdt-solana-qr.png" alt="USDT Solana QR Code" width="140"> |
+
+---
+
+## Installation in CloudStream
+
+**Option 1 — 1-Click Install (Android phones & tablets):**
+
+[![Install in CloudStream](https://img.shields.io/badge/1--Click%20Install-CloudStream-2563EB?style=for-the-badge)](https://streamcraftlabs.github.io/cloudstream-plugin/)
+
+**Option 2 — Manual Install (Android TV & Mobile):**
+
+1. Open the **CloudStream** app on your Android phone, tablet, or Android TV.
+2. Go to **Settings** → **Extensions** → **Add repository**.
+3. Enter the **Shortcode**:
+
+```text
+tmdbhub
+```
+
+*(Or paste the full repository URL directly:)*
+
+```text
+https://raw.githubusercontent.com/streamcraftlabs/cloudstream-plugin/builds/repo.json
+```
+
+4. Open the **Global TMDB CloudStream** repository and install **TMDBStream**.
+5. Updates are built and published automatically via CI whenever a new version is released.
+
+---
+
+## Included Sources
+
+All sources run concurrently inside **TMDBStream** and fetch their **own independent subtitle tracks** to ensure proper playback synchronization.
+
+| Source | Media Types | Built-in Subtitles |
+|---|---|---|
+| **VidRock** | Movies, TV Series, Anime | Multi-language |
+| **VidNest** | Movies, TV Series | Multi-language |
+| **VidLink** | Movies, TV Series | Multi-language |
+| **VixSrc** | Movies, TV Series | Multi-language |
+| **KissKH** | Asian Movies & Series *(KR / JP / CN / TH)* | Multi-language |
+| **Asiaflix** | Asian Movies & Series *(KR / JP / CN / TH)* | Multi-language |
+| **HiAnime** | Anime *(TMDB → AniList)* | Multi-language |
+
+---
+
+## Key Features
+
+- **Unified TMDB Catalog, Asian & Genre Categories:** Clean TMDB home categories (`Popular Movies`, `Popular Series`, `Top Movies`, `Top Series`, `Asian Movies`, `Action`, `Comedy`, `Crime`, `Family`, `Horror`, `Music`, `Sci-Fi`, `Thriller`, `Animation`, `Korean Drama`, `Japanese Drama`, `Chinese Drama`, plus `Search`) with automatic TMDB → AniList / Asian drama matching and absolute/seasonal episode mapping.
+- **Strict Original-Voice Filtering:** Automatically filters out regional/dubbed mirrors and selects only sources matching the title's original audio language.
+- **Native On-Device Decryption:** Runs AES-256-GCM, AES-128-CBC (streams & subtitles), SHA-256, and XSalsa20-Poly1305 directly inside Android without any external server.
+- **Smart Quality Filtering & Deduplication:** Prioritizes **2160p (4K)**, **1080p**, and **720p** *(with safe fallback to the highest available resolution when only SD is present)* with zero duplicate sources or resolutions.
+- **Built-in Multi-Language Subtitles:** Attaches clean, normalized soft subtitles from active video sources only (capped per language per provider), automatically reads CloudStream's **Settings → Subtitles** (*Auto-select* & *Download languages*), and groups results cleanly by provider or language with top-source prioritization.
+
+---
+
+## Optional Settings
+
+In **CloudStream → Settings → Extensions → Global TMDB CloudStream → TMDBStream (Settings icon)**, you can optionally configure:
+- **Digital Releases Only:** Toggle on/off to show only movies with Digital/Physical releases and aired series across both the home page and search *(enabled by default; refresh the home page after changing)*.
+- **Subtitle Grouping:** Choose **By Provider** (`[VidNest] English`) or **By Language** (`English • VidNest`).
+- **Auto-Select Subtitle Priority:** Automatically prioritize subtitles matching the top video source (`Auto`), lock a preferred provider (`VidNest`, `VidRock`, `VidLink`, `HiAnime`, `KissKH`, `Asiaflix`), or sort purely alphabetically (`None`).
+- **VidRock / VidNest / VidLink / VixSrc Custom Mirror URL:** Override default domains if blocked by your ISP.
+- **Use Built-in Stream Proxy (VidLink):** Enable only if direct VidLink playback fails on your network.
+
+---
+
+## Troubleshooting & Community
+
+- **Update Cache / SHA-256 Mismatch:** CloudStream caches extension manifests for ~15 minutes. If you see a `DigestException` right after a new release, wait ~15 minutes or go to Android **App Info → CloudStream → Force Stop → Clear Cache** and update again.
+- **Subtitle Filtering:** To show only your preferred languages in the player, configure **Settings → Subtitles → Auto select language / Download languages** in CloudStream — **TMDBStream** reads those preferences automatically.
+- **ISP Domain Blocks:** Set a working mirror domain inside the plugin's Settings dialog if a source is blocked by your network.
+- **Bug Reports & Requests:** Encountered a broken title or stream error? Feel free to open an issue on the [Issues page](https://github.com/streamcraftlabs/cloudstream-plugin/issues).
+
