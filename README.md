@@ -75,14 +75,14 @@ All sources run concurrently inside **TMDBStream** and fetch their **own indepen
 - **Native On-Device Decryption:** Runs AES-256-GCM, AES-128-CBC (streams & subtitles), SHA-256, and XSalsa20-Poly1305 directly inside Android without any external server.
 - **Smart Quality Filtering & Deduplication:** Prioritizes **2160p (4K)**, **1080p**, **720p**, **480p**, and **Auto** with zero duplicate sources or resolutions.
 - **Built-in Multi-Language Subtitles:** Attaches clean, normalized soft subtitles from active video sources only (capped per language per provider), automatically reads CloudStream's **Settings → Subtitles** (*Auto-select* & *Download languages*), and always labels results in `[Source] Language` format with top-source prioritization (`*`).
-- **Cross-Device Cloud Sync (End-to-End Encrypted):** Built-in **AES-256-GCM** encrypted sync dedicated exclusively to **TMDBStream** (devices must run **TMDBStream** with a `TMDBS-` Sync Key). Sync watch history, continue-watching resume positions, library, **TMDBStream** settings, CloudStream settings, and saved logins across phones, tablets, and Android TV using a short **Sync Key** (`TMDBS-XXXX-XXXX-XXXX`), QR Code, or **8-digit TV pairing code** (no account required). Device-specific UI & layout settings always stay local so phone and TV layouts never clash.
+- **Cross-Device Cloud Sync (End-to-End Encrypted):** Built-in **AES-256-GCM** encrypted sync dedicated exclusively to **TMDBStream** (devices must run **TMDBStream**). Sync watch history, continue-watching resume positions, library, **TMDBStream** settings, CloudStream settings, and saved logins across phones, tablets, and Android TV using a short **Sync Key** (`XXXX-XXXX-XXXX`), QR Code, or **8-digit TV pairing code** (no account required). Device-specific UI & layout settings always stay local so phone and TV layouts never clash.
 
 ---
 
 ## Optional Settings
 
 In **CloudStream → Settings → Extensions → Global TMDB CloudStream → TMDBStream (Settings icon)**, you can optionally configure:
-- **Cloud Sync:** Set up a new short **Sync Key** (`TMDBS-...`), connect an existing key, or pair an Android TV by scanning a **QR Code** or entering an 8-digit code. Toggle each sync category independently (*Watch History & Library*, *TMDBStream Settings*, and *CloudStream App Settings & Logins*).
+- **Cloud Sync:** Set up a new short **Sync Key** (`XXXX-XXXX-XXXX`), connect an existing key, or pair an Android TV by scanning a **QR Code** or entering an 8-digit code. Toggle each sync category independently (*Watch History & Library*, *TMDBStream Settings*, and *CloudStream App Settings & Logins*).
 - **Digital Releases Only:** Toggle on/off to show only movies with Digital/Physical releases and aired series across both the home page and search *(enabled by default; refresh the home page after changing)*.
 - **Auto-Select Subtitle Priority:** Automatically prioritize subtitles matching the top video source (`Auto`), lock a preferred provider (`VidNest`, `VidRock`, `VidLink`, `HiAnime`, `KissKH`, `Asiaflix`), or sort purely alphabetically (`None`). Labels always follow the `[Source] Language` format (with `*` on the priority source).
 - **VidRock / VidNest / VidLink / VixSrc Custom Mirror URL:** Override default domains if blocked by your ISP.
