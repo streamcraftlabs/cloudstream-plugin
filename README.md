@@ -4,6 +4,7 @@
 ![Shortcode](https://img.shields.io/badge/Shortcode-tmdbhub-10B981?style=for-the-badge)
 ![Quality](https://img.shields.io/badge/Quality-Up%20to%204K-8B5CF6?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-plugin/stargazers)
+[![Issues & Requests](https://img.shields.io/badge/Issues%20%26-Requests-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/cloudstream-plugin/issues/new/choose)
 
 Unified **TMDB** extension (**TMDBStream**) for **CloudStream** providing global Movies, TV Series, Asian Dramas, and Anime up to **4K (2160p)** from 7 concurrent sources (**VidRock**, **VidNest**, **VidLink**, **VixSrc**, **KissKH**, **Asiaflix**, and **HiAnime**) with built-in multi-language subtitles.
 

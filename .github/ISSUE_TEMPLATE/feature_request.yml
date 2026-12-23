@@ -1,0 +1,18 @@
+name: "Feature Request / Suggestion"
+description: "Suggest a new feature, source, or improvement"
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: "What would you like to request?"
+      description: "Describe the feature, source, or improvement clearly."
+      placeholder: "Example: Add support for ..."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Additional Details (optional)"
+      placeholder: "Any examples, links, or screenshots that help explain the idea."

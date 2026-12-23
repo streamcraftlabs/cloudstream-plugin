@@ -1,0 +1,47 @@
+name: "Bug Report / Broken Source"
+description: "Report a broken title, stream error, subtitle issue, or plugin bug"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: device
+    attributes:
+      label: "Device"
+      options:
+        - "Android Phone / Tablet"
+        - "Android TV / Google TV / STB"
+        - "Desktop / Other"
+    validations:
+      required: true
+  - type: input
+    id: plugin_version
+    attributes:
+      label: "Plugin Version (optional)"
+      placeholder: "e.g. v54"
+  - type: input
+    id: title_affected
+    attributes:
+      label: "Movie / Series Title & Episode (optional)"
+      placeholder: "e.g. Inception (2010) or One Piece S21E1080"
+  - type: dropdown
+    id: source
+    attributes:
+      label: "Affected Source (optional)"
+      options:
+        - "All / Not sure"
+        - "VidRock"
+        - "VidNest"
+        - "VidLink"
+        - "VixSrc"
+        - "KissKH"
+        - "Asiaflix"
+        - "HiAnime"
+        - "Cloud Sync / Supporter"
+  - type: textarea
+    id: details
+    attributes:
+      label: "What happened?"
+      description: "Describe the error message, subtitle problem, or steps to reproduce."
+      placeholder: "Example: Stream stuck loading / error code 2004 / subtitle missing..."
+    validations:
+      required: true
