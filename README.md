@@ -76,7 +76,7 @@ All sources run concurrently inside **TMDBStream** and fetch their **own indepen
 
 ## Key Features
 
-- **Unified TMDB Catalog, Asian & Genre Categories:** Clean TMDB home categories (`Popular Movies`, `Popular Series`, `Top Movies`, `Top Series`, `Action`, `Comedy`, `Crime`, `Family`, `Horror`, `Music`, `Sci-Fi`, `Thriller`, `Animation`, `Korean Movies`, `Korean Series`, `Japanese Movies`, `Japanese Series`, `Chinese Movies`, `Chinese Series`, `Indonesian Movies`, `Anime`, plus `Search`) with automatic TMDB → AniList / Asian drama matching and absolute/seasonal episode mapping.
+- **Unified TMDB Catalog, Asian & Genre Categories:** Clean TMDB home categories (`Popular Movies`, `Popular Series`, `Top Movies`, `Top Series`, `Action`, `Comedy`, `Crime`, `Family`, `Horror`, `Music`, `Sci-Fi`, `Thriller`, `Animation`, `Korean Movies`, `Korean Series`, `Japanese Movies`, `Japanese Series`, `Chinese Movies`, `Chinese Series`, `Indonesian Movies`, `Hindi Movies`, `Anime`, plus `Search`) with automatic TMDB → AniList / Asian drama matching and absolute/seasonal episode mapping.
 - **Strict Original-Voice Filtering:** Automatically filters out regional/dubbed mirrors and selects only sources matching the title's original audio language.
 - **Native On-Device Decryption:** Runs AES-256-GCM, AES-128-CBC (streams & subtitles), SHA-256, and XSalsa20-Poly1305 directly inside Android without any external server.
 - **Smart Quality Filtering & Deduplication:** Prioritizes **2160p (4K)**, **1080p**, **720p**, **480p**, and **Auto** with zero duplicate sources or resolutions.
