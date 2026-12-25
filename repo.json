@@ -1,0 +1,8 @@
+{
+  "name": "Global TMDB CloudStream",
+  "description": "Unified TMDB CloudStream extension repository for global Movies & TV Series up to 4K with built-in multi-language subtitles",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/streamcraftlabs/cloudstream-plugin/builds/plugins.json"
+  ]
+}
