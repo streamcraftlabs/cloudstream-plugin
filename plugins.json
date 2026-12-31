@@ -1,0 +1,24 @@
+[
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.themoviedb.org&sz=%size%",
+    "fileHash": "sha256-5a762343041cac01b6d7735ada600ea6bd9ca29baaa58ef0d474d2dec2584097",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/cloudstream-plugin",
+    "fileSize": 302506,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 70,
+    "internalName": "TMDBStream",
+    "description": "Unified TMDB provider for global Movies, TV Series, Asian Dramas, and Anime up to 4K via VidRock (Atlas), VidNest (FlixHQ), VidLink, VixSrc, KissKH, Asiaflix, and HiAnime with built-in multi-language subtitles",
+    "url": "https://github.com/streamcraftlabs/cloudstream-plugin/releases/download/v70/TMDBStream.cs3",
+    "name": "TMDBStream"
+  }
+]
